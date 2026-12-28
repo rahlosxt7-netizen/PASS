@@ -52,3 +52,39 @@ On first launch the vault is uninitialized. Enter a Master Password of at least 
 - `INTEGRATION_REQUEST.md` — UI text/control issues requiring the original designer's approval
 - `BUILD_REPORT.md` — current verification status (historical results are labelled)
 - `TEST_REPORT.md` — test scope and current CI status
+# PASS — Secure Password Manager
+
+PASS is a lightweight, offline-first password manager designed to securely store and manage passwords and sensitive account information locally on your device.
+
+## Features
+
+- **Encrypted Vault:** Securely stores passwords and sensitive information in an encrypted local database.
+- **Master Password:** Protects the vault with a single master password.
+- **Strong Encryption:** Uses Argon2id for key derivation and XChaCha20-Poly1305 for authenticated encryption.
+- **Account Management:** Add, edit, delete, and organize saved accounts.
+- **Fast Search:** Quickly find stored accounts and credentials.
+- **Automatic Locking:** Automatically locks the vault after inactivity or when the application closes.
+- **Encrypted Backups:** Export and import encrypted vault backups.
+- **Offline-First:** Works without an internet connection. Your vault stays on your device.
+- **Modern Interface:** Clean and intuitive user interface focused on simplicity and usability.
+
+## Tech Stack
+
+- Tauri 2
+- Rust
+- React
+- TypeScript
+- Vite
+- SQLite
+- Argon2id
+- XChaCha20-Poly1305
+
+## Philosophy
+
+PASS is built around three principles:
+
+- **Privacy:** Keep sensitive data local.
+- **Security:** Protect stored credentials with modern cryptography.
+- **Simplicity:** Make password management fast and straightforward.
+
+**PASS — Your passwords. Your device. Your control.**
