@@ -1,5 +1,5 @@
 # PASS — Windows Password Manager
-
+hi im just wanna saying the app will be have a just one Release , bye , u can edit it or change anything 
 PASS is a local-first Windows password manager built with Tauri 2, React + TypeScript, Rust, and SQLite. The vault encrypts account passwords and notes locally and supports encrypted backups.
 
 The interface layout and visual components remain unchanged in this maintenance pass. Typography now uses Windows-native Segoe UI Variable / Segoe UI with Arabic system fallbacks; proprietary Apple SF font files are not bundled.
