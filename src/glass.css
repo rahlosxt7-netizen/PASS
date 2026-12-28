@@ -1,0 +1,25 @@
+/* Three materials: panel (no blur), chrome (blur) and floating (dense blur). */
+[data-theme=glass]{--bg:#111a3d;--rim:linear-gradient(155deg,#ffffffb0,#ffffff1f 28%,#ffffff0a 62%,#ffffff66)}
+[data-theme=glass] .glass{border-color:transparent;backdrop-filter:blur(22px) saturate(170%);background:linear-gradient(165deg,#ffffff26,#ffffff0d 45%,#ffffff14);box-shadow:0 1px 2px #0003,0 18px 44px -12px #00000055,inset 0 1px 0 #ffffff38,inset 0 -12px 24px -18px #ffffff66}
+[data-theme=glass] .glass::before{content:'';position:absolute;inset:-1px;border-radius:inherit;padding:1px;pointer-events:none;background:var(--rim);mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude}
+[data-theme=glass] :is(nav,.locked).glass{backdrop-filter:blur(30px) saturate(190%) brightness(1.06)}
+[data-theme=glass] :is(dialog,.toast).glass{backdrop-filter:blur(44px) saturate(200%);background:linear-gradient(165deg,#47538ccc,#232c5ccc);box-shadow:0 32px 80px -16px #000a,inset 0 1px 0 #ffffff59}
+[data-theme=glass] :is(input:not([type=checkbox]),select,textarea){background:#0a10302e;box-shadow:inset 0 2px 5px #0003,0 1px 0 #ffffff26}
+[data-theme=glass] :is(.chip,.indicator,.seg i,.row.on){box-shadow:inset 0 1px 0 #ffffff66,inset 0 -1px 0 #ffffff1a,0 4px 12px #0002}
+[data-theme=glass][data-reduce=true] :is(.glass,dialog.glass){backdrop-filter:none}
+[data-theme=glass][data-reduce=true] :is(dialog,.toast).glass{background:#2b3566}
+[data-theme=dark] dialog.glass{background:#2c2c2e}
+
+/* Typography and proportions */
+h1{letter-spacing:-.02em}[dir=rtl] h1{letter-spacing:0}[dir=rtl] body{line-height:1.65}
+h2{font-weight:650}.row b{font-weight:600}.row small{font-size:13px}.row{min-height:60px}[data-compact=true] .row{min-height:48px}
+.stats{grid-column:1/-1;display:flex;justify-content:space-around;text-align:center}.stats b{font-size:30px;font-variant-numeric:tabular-nums}
+.detail>.avatar,
+.settings{gap:0;padding:6px 22px}.settings>*{min-height:66px;border-bottom:1px solid var(--edge)}.settings>:last-child{border:0}.settings>small{display:flex;align-items:center}
+.add{gap:18px 16px;padding:24px}.add label{font-size:13px;font-weight:600}
+.locked{gap:16px;border-radius:36px}.locked h1{font-size:34px}
+.empty{text-align:center;padding:48px 24px}
+.search{position:relative;flex:0 1 340px}.search input{max-width:none;padding-inline-end:70px!important}.search kbd{position:absolute;inset-inline-end:14px;top:50%;translate:0 -50%;font:12px inherit;color:var(--muted);pointer-events:none}
+
+/* Direction: keep Latin values LTR but align them with the Arabic layout */
+[dir=rtl] input[dir=ltr]{text-align:right}
